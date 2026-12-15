@@ -1,0 +1,6 @@
+{
+  "name": "spring-boot-harness",
+  "displayName": "Spring Boot AI Harness",
+  "version": "0.1.0",
+  "description": "Specialized Spring Boot Clean Architecture subagents (trade-off architect, Java reviewer, security auditor, bug hunter, test engineer)."
+}

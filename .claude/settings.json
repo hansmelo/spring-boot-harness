@@ -1,0 +1,36 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./mvnw spotless:apply -q || true"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/git-gate.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./mvnw test jacoco:report jacoco:check pmd:check spotbugs:check -q || { echo 'Harness Stop Gate failed: ensure >=80% JaCoCo coverage and zero PMD, SpotBugs/FindSecBugs, or ArchUnit violations before finishing.' >&2; exit 2; }"
+          }
+        ]
+      }
+    ]
+  }
+}
