@@ -1,9 +1,7 @@
-# Spring Boot Engineering Contract (Claude Code Harness)
+# Spring Boot Engineering Contract
 
-Follow all architectural rules, Clean Architecture boundaries, and quality/security gates defined in `@AGENTS.md`.
+Follow `@AGENTS.md` for architecture boundaries, domain invariants, and completion criteria.
 
 ## Key Commands
-- Format code: `./mvnw spotless:apply`
-- Run fast unit/slice/ArchUnit + coverage gate (>=80%): `./mvnw spotless:check pmd:check pmd:cpd-check test jacoco:report jacoco:check spotbugs:check`
-- Full verification (includes OWASP CVSS >= 7.0 dependency vulnerability gate): `./mvnw verify`
-- End-to-end multi-agent delivery loop: `/deliver <feature description>`
+- Auto-format: `./mvnw spotless:apply`
+- End-of-task verification: `./mvnw verify` (runs tests, `CleanArchTest`, Spotless check, JaCoCo >= 80% coverage, PMD/CPD, and SpotBugs/FindSecBugs)
