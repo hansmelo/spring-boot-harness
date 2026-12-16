@@ -2,7 +2,7 @@
 
 > **Agent = Model + Harness** (*Engenharia de Orquestração e Controle*)
 
-A production-ready **Harness Engineering** blueprint for developing **Java 21 + Spring Boot 3.4+** applications with **Clean Architecture**, **Clean Code**, **Spring Security**, **>= 80% test coverage**, **zero High/Critical vulnerabilities**, and **multi-agent specialist reviews**—compatible out of the box with **Google Antigravity**, **Claude Code**, and **native Git hooks**.
+A production-ready **Harness Engineering** blueprint for developing **Java 21 + Spring Boot 4.2+** applications with **Clean Architecture**, **Clean Code**, **Spring Security**, **>= 80% test coverage**, **zero High/Critical vulnerabilities**, and **multi-agent specialist reviews**—compatible out of the box with **Google Antigravity**, **Claude Code**, and **native Git hooks**.
 
 ![Harness Engineering — Orchestration & Control](docs/images/harness-engineering-en.jpg)
 
@@ -41,7 +41,7 @@ This project wraps AI coding agents (and human contributors) in a **closed-loop 
 spring-boot-harness/
 ├── AGENTS.md                                  # Shared Clean Architecture & Harness contract (Antigravity / Codex)
 ├── CLAUDE.md                                  # Claude Code entrypoint referencing AGENTS.md
-├── pom.xml                                    # Spring Boot 3.4, Java 21, Spotless, JaCoCo >=80%, PMD, SpotBugs, OWASP
+├── pom.xml                                    # Spring Boot 4.2, Java 21, Spotless, JaCoCo >=80%, PMD, SpotBugs, OWASP
 ├── .agents/                                   # GOOGLE ANTIGRAVITY HARNESS
 │   ├── hooks.json                             # Lifecycle hooks (PostToolUse Spotless, PreToolUse Git gate, Stop gate)
 │   ├── hooks/                                 # JSON stdin/stdout hook handlers

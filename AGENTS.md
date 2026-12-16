@@ -1,7 +1,7 @@
 # Spring Boot Engineering Contract (Harness Rules)
 
 ## Stack
-- **Runtime**: Java 21, Spring Boot 3.4+, Maven Wrapper (`./mvnw`)
+- **Runtime**: Java 21, Spring Boot 4.2+, Maven Wrapper (`./mvnw`)
 - **Architecture**: Strict Clean Architecture enforced by ArchUnit (`CleanArchTest`)
 - **Quality & Security Gates**:
   - Auto-formatting: **Spotless** (`google-java-format` AOSP 4-space)
